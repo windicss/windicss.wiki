@@ -1,5 +1,11 @@
 ## [Introduction](https://github.com/voorjaar/windicss/wiki/Introduction)
 
+- [What is windicss](https://github.com/voorjaar/windicss/wiki/Introduction#what-is-windicss)
+
+- [Why using it?](https://github.com/voorjaar/windicss/wiki/Introduction#why-using-it)
+
+- [How it works?](https://github.com/voorjaar/windicss/wiki/Introduction#how-it-works)
+
 ## [Getting started](https://github.com/voorjaar/windicss/wiki/Getting-started)
 
 - [Installation](https://github.com/voorjaar/windicss/wiki/Getting-started#installation)
