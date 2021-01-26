@@ -2,14 +2,14 @@
 
 **Introduction**<br>
 [What is windicss](Introduction#what-is-windicss)<br>
-[Why using it?](Introduction#why-using-it)<br>
-[How it works?](Introduction#how-it-works)
+[Why using it](Introduction#why-using-it)<br>
+[How it works](Introduction#how-it-works)
 
 **Getting Started**<br>
 [Installation](Getting-started#installation)<br>
 [Release Notes](https://github.com/voorjaar/windicss/releases)<br>
 [Using with Preprocessors](Getting-started#using-with-preprocessors)<br>
-[Contributing Instruction](https://github.com/voorjaar/windicss/blob/main/CONTRIBUTING.md)<br>
+[Contributing Instructions](https://github.com/voorjaar/windicss/blob/main/CONTRIBUTING.md)<br>
 
 **Customization**<br>
 [Configuration](Getting-started#installation)<br>
@@ -41,7 +41,7 @@
 [Borders](Variants)<br>
 [Effects](Variants)<br>
 [Tables](Variants)<br>
-[Transitions And Animation](Variants)<br>
+[Transitions and Animation](Variants)<br>
 [Transforms](Variants)<br>
 [Interactivity](Variants)<br>
 [SVG](Variants)<br>
