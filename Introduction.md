@@ -18,7 +18,7 @@ We can imagine that SFC frameworks like vuejs and sveltejs have built-in CSS syn
 
 Tailwindcss generates css based on your css configuration file, so it can only generate the ones you configured, as for the ones you don't configured, it can't do anything. Windicss not only supports configuration files, but also supports Unrestricted build. This means that for variables like numbers, sizes, scores, colors, you don't need to configure them, windicss will automatically generate them according to your semantics. You can even pass in variable names, which is very useful in combination with css variables.
 
-1. Number
+#### 1. Number
 
 ```js
 p-${float[0,...infinite]} -> padding: ${float/4}rem
@@ -27,7 +27,7 @@ p-2.5 -> padding: 0.625rem;
 p-3.2 -> padding: 0.8rem;
 ```
 
-2. Size
+#### 2. Size
 
 ```js
 p-${size} -> padding: ${size} // ${size} should end up with rem|em|px|vh|vw|ch|ex
@@ -36,14 +36,14 @@ p-3px -> padding: 3px;
 p-4rem -> padding: 4rem;
 ```
 
-3. Fraction
+#### 3. Fraction
 ```js
 w-${fraction} -> width: ${fraction -> precent}
 
 w-9/12 -> width: 75%;
 ```
 
-4. Color
+#### 4. Color
 ```js
 bg-${color} -> background-color: rgba(...)
 
@@ -54,7 +54,7 @@ bg-hex-${hex} -> background-color: rgba(...)
 bg-hex-1c1c1e -> background-color: rgba(28, 28, 30, var(--tw-bg-opacity));
 ```
 
-5. Variable
+#### 5. Variable
 ```js
 bg-$${variableName}
 
