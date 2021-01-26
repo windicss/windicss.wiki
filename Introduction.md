@@ -70,13 +70,17 @@ In addition to Unrestricted build, windicss has many other features.
 
 #### 1. variant attribute
 
-    You can use all variants as html attributes to group your utilities. But you should not use mixed attributes, such as sm:hover will not be supported, in this case you should use utility group instead.
+You can use all variants as html attributes to group your utilities. But you should not use mixed attributes, such as sm:hover will not be supported, in this case you should use utility group instead.
 
-    `<div sm="bg-white font-bold" hover="bg-gray-200" dark="bg-gray-900"/>`
+```html
+<div sm="bg-white font-bold" hover="bg-gray-200" dark="bg-gray-900"/>
+```
 
 #### 2. utility group
 
-    `<div class="bg-white font-light sm:hover:(bg-gray-100 font-medium)"/>`
+```html
+<div class="bg-white font-light sm:hover:(bg-gray-100 font-medium)"/>
+```
 
 #### 3. cross browser support
 
@@ -172,18 +176,18 @@ The Compilation Mode synthesizes all the css attributes corresponding to the uti
 
 ```html
 <div class="windi-15wa4me">
-<img class="windi-1q7lotv" src="/img/erin-lindford.jpg" alt="Woman's Face">
-<div class="windi-7831z4">
-  <div class="windi-x3f008">
-    <p class="windi-2lluw6">
-      Erin Lindford
-    </p>
-    <p class="windi-1caa1b7">
-      Product Engineer
-    </p>
+  <img class="windi-1q7lotv" src="/img/erin-lindford.jpg" alt="Woman's Face">
+  <div class="windi-7831z4">
+    <div class="windi-x3f008">
+      <p class="windi-2lluw6">
+        Erin Lindford
+      </p>
+      <p class="windi-1caa1b7">
+        Product Engineer
+      </p>
+    </div>
+    <button class="windi-d2pog2">Message</button>
   </div>
-  <button class="windi-d2pog2">Message</button>
-</div>
 </div>
 ```
 
