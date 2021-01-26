@@ -1,7 +1,8 @@
+[Home](Home) |
 [Introduction](Introduction) |
 [Getting Started](Getting-started) |
 [Customization](Customization) |
-[Base styles](Base-Styles) |
+[Base Styles](Base-Styles) |
 [Variants](Variants) |
 [Utilities](Utilities) |
 [Interfaces](Interfaces)
