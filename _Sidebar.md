@@ -7,7 +7,7 @@
 
 **Getting Started**<br>
 [Installation](Getting-started#installation)<br>
-[Contributing](Getting-started#using-with-preprocessors)<br>
+[Using with Preprocessors](Getting-started#using-with-preprocessors)<br>
 
 **Customization**<br>
 
