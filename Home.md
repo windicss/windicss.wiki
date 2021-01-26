@@ -1,1 +1,1 @@
-windicss is a css compiler or css interpreter, which is based on the grammar of tailwindcss and adds other features.
+windicss is a css compiler based on the grammar of tailwindcss and adds other features.
