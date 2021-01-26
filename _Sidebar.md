@@ -1,23 +1,24 @@
-## [Introduction](https://github.com/voorjaar/windicss/wiki/Introduction)
+[Home](Home)
 
-- [What is windicss](https://github.com/voorjaar/windicss/wiki/Introduction#what-is-windicss)
+**Introduction**<br>
+[What is windicss](Introduction#what-is-windicss)<br>
+[Why using it?](Introduction#why-using-it)<br>
+[How it works?](Introduction#how-it-works)
 
-- [Why using it?](https://github.com/voorjaar/windicss/wiki/Introduction#why-using-it)
+**Getting Started**<br>
+[Installation](Getting-started#installation)<br>
+[Contributing](Getting-started#using-with-preprocessors)<br>
 
-- [How it works?](https://github.com/voorjaar/windicss/wiki/Introduction#how-it-works)
+**Customization**<br>
 
-## [Getting started](https://github.com/voorjaar/windicss/wiki/Getting-started)
+**Base Styles**<br>
 
-- [Installation](https://github.com/voorjaar/windicss/wiki/Getting-started#installation)
+**Utilities**<br>
 
-- [Using with Preprocessors](https://github.com/voorjaar/windicss/wiki/Getting-started#using-with-preprocessors)
+**Interfaces**<br>
 
-## [Customization](https://github.com/voorjaar/windicss/wiki/Customization)
-
-## [Base styles](https://github.com/voorjaar/windicss/wiki/Base-stypes)
-
-## [Utilities](https://github.com/voorjaar/windicss/wiki/Utilities)
-
-## [Interfaces](https://github.com/voorjaar/windicss/wiki/Interfaces)
+**Development**<br>
+[Releases](https://github.com/voorjaar/windicss/releases)<br>
+[Contributing](https://github.com/voorjaar/windicss/blob/main/CONTRIBUTING.md)<br>
 
 
