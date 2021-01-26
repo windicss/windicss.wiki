@@ -1,13 +1,13 @@
-## [Introduction](https://github.com/voorjaar/windicss/wiki/Introduction)
+## [Introduction](/voorjaar/windicss/wiki/Introduction)
 
-## [Getting started](https://github.com/voorjaar/windicss/wiki/Getting-started)
+## [Getting started](/voorjaar/windicss/wiki/Getting-started)
 
-## [Customization](https://github.com/voorjaar/windicss/wiki/Customization)
+## [Customization](/voorjaar/windicss/wiki/Customization)
 
-## [Base styles](https://github.com/voorjaar/windicss/wiki/Base-stypes)
+## [Base styles](/voorjaar/windicss/wiki/Base-stypes)
 
-## [Utilities](https://github.com/voorjaar/windicss/wiki/Utilities)
+## [Utilities](/voorjaar/windicss/wiki/Utilities)
 
-## [Interfaces](https://github.com/voorjaar/windicss/wiki/Interfaces)
+## [Interfaces](/voorjaar/windicss/wiki/Interfaces)
 
 
