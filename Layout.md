@@ -265,8 +265,10 @@ Utilities for controlling the placement of positioned elements.
 | :---- | :--------- |
 | `inset-${float}` | top: `${float/4}rem;`<br>right: `${float/4}rem;`<br>bottom: `${float/4}rem;`<br>left: `${float/4}rem;` |
 | `inset-${fraction}` | top: `${percent};`<br>right: `${percent};`<br>bottom: `${percent};`<br>left: `${percent};` |
+| `inset-${size}` | top: `${size};`<br>right: `${size};`<br>bottom: `${size};`<br>left: `${size};` |
 | `-inset-${float}` | top: `-${float/4}rem;`<br>right: `-${float/4}rem;`<br>bottom: `-${float/4}rem;`<br>left: `-${float/4}rem;` |
 | `-inset-${fraction}` | top: `-${percent};`<br>right: `-${percent};`<br>bottom: `-${percent};`<br>left: `-${percent};` |
+| `-inset-${size}` | top: `-${size};`<br>right: `-${size};`<br>bottom: `-${size};`<br>left: `-${size};` |
 
 ### Inset Y
 
@@ -288,8 +290,11 @@ Utilities for controlling the placement of positioned elements.
 | :---- | :--------- |
 | `inset-y-${float}` | top: `${float/4}rem;`<br>bottom: `${float/4}rem;` |
 | `inset-y-${fraction}` | top: `${percent};`<br>bottom: `${percent};` |
+| `inset-y-${size}` | top: `${size};`<br>bottom: `${size};` |
 | `-inset-y-${float}` | top: `-${float/4}rem;`<br>bottom: `-${float/4}rem;` |
-| `-inset-y-${fraction}` | top: `${percent};`<br>bottom: `${percent};` |
+| `-inset-y-${fraction}` | top: `-${percent};`<br>bottom: `-${percent};` |
+| `-inset-y-${size}` | top: `-${size};`<br>bottom: `-${size};` |
+
 
 ### Inset X
 
@@ -311,8 +316,10 @@ Utilities for controlling the placement of positioned elements.
 | :---- | :--------- |
 | `inset-x-${float}` | right: `${float/4}rem;`<br>left: `${float/4}rem;` |
 | `inset-x-${fraction}` | right: `${percent};`<br>left: `${percent};` |
+| `inset-x-${size}` | right: `${size};`<br>left: `${size};` |
 | `-inset-x-${float}` | right: `-${float/4}rem;`<br>left: `-${float/4}rem;` |
-| `-inset-x-${fraction}` | right: `${percent};`<br>left: `${percent};` |
+| `-inset-x-${fraction}` | right: `-${percent};`<br>left: `-${percent};` |
+| `-inset-x-${size}` | right: `-${size};`<br>left: `-${size};` |
 
 ### Top
 
@@ -334,8 +341,10 @@ Utilities for controlling the placement of positioned elements.
 | :---- | :--------- |
 | `top-${float}` | top: `${float/4}rem;` |
 | `top-${fraction}` | top: `${percent};` |
+| `top-${size}` | top: `${size};` |
 | `-top-${float}` | top: `-${float/4}rem;` |
-| `-top-${fraction}` | top: `${percent};` |
+| `-top-${fraction}` | top: `-${percent};` |
+| `-top-${size}` | top: `-${size};` |
 
 ### Right
 
@@ -357,8 +366,10 @@ Utilities for controlling the placement of positioned elements.
 | :---- | :--------- |
 | `right-${float}` | right: `${float/4}rem;` |
 | `right-${fraction}` | right: `${percent};` |
+| `right-${size}` | right: `${size};` |
 | `-right-${float}` | right: `-${float/4}rem;` |
-| `-right-${fraction}` | right: `${percent};` |
+| `-right-${fraction}` | right: `-${percent};` |
+| `-right-${size}` | right: `-${size};` |
 
 ### Bottom
 
@@ -380,8 +391,10 @@ Utilities for controlling the placement of positioned elements.
 | :---- | :--------- |
 | `bottom-${float}` | bottom: `${float/4}rem;` |
 | `bottom-${fraction}` | bottom: `${percent};` |
+| `bottom-${size}` | bottom: `${size};` |
 | `-bottom-${float}` | bottom: `-${float/4}rem;` |
-| `-bottom-${fraction}` | bottom: `${percent};` |
+| `-bottom-${fraction}` | bottom: `-${percent};` |
+| `-bottom-${size}` | bottom: `-${size};` |
 
 ### Left
 
@@ -403,5 +416,61 @@ Utilities for controlling the placement of positioned elements.
 | :---- | :--------- |
 | `left-${float}` | left: `${float/4}rem;` |
 | `left-${fraction}` | left: `${percent};` |
+| `left-${size}` | left: `${size};` |
 | `-left-${float}` | left: `-${float/4}rem;` |
-| `-left-${fraction}` | left: `${percent};` |
+| `-left-${fraction}` | left: `-${percent};` |
+| `-left-${size}` | left: `-${size};` |
+
+### Customizing
+
+```js
+// tailwind.config.js
+module.exports = {
+  theme: {
+    inset: {
+      'sm': '1rem',
+      'lg': '4rem'
+    }
+  }
+}
+```
+
+## [Visibility](https://tailwindcss.com/docs/visibility)
+
+Utilities for controlling the visibility of an element.
+
+| Class | Properties |
+| :---- | :--------- |
+| visible | visibility: visible; |
+| invisible | visibility: hidden; |
+
+## [Z-Index](https://tailwindcss.com/docs/z-index) ⭐️
+
+Utilities for controlling the stack order of an element.
+
+### Static Utilities
+
+| Class | Properties |
+| :---- | :--------- |
+| z-auto | z-index: auto; |
+
+### Dynamic Utilities
+
+| Class | Properties |
+| :---- | :--------- |
+| `z-${int}` | `z-index: ${int};` |
+| `-z-${int}` | `z-index: -${int};` |
+
+### Customizing
+
+```js
+// tailwind.config.js
+module.exports = {
+  theme: {
+    zIndex: {
+      'first': 10,
+      'seconde': 20,
+    }
+  }
+}
+```
