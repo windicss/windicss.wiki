@@ -1,4 +1,4 @@
-## [Padding](https://tailwindcss.com/docs/padding)
+## [Padding](https://tailwindcss.com/docs/padding) ⭐️
 
 Utilities for controlling an element's padding.
 
@@ -56,7 +56,7 @@ module.exports = {
 }
 ```
 
-## [Margin](https://tailwindcss.com/docs/margin)
+## [Margin](https://tailwindcss.com/docs/margin) ⭐️
 
 Utilities for controlling an element's margin.
 
@@ -135,7 +135,7 @@ module.exports = {
 }
 ```
 
-## [Space Between](https://tailwindcss.com/docs/space)
+## [Space Between](https://tailwindcss.com/docs/space) ⭐️
 
 Utilities for controlling the space between child elements.
 
