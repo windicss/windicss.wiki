@@ -1,4 +1,4 @@
-## [Border Radius](https://tailwindcss.com/docs/border-radius)
+## [Border Radius](https://tailwindcss.com/docs/border-radius) ⭐️
 
 Utilities for controlling the border radius of an element.
 
@@ -130,7 +130,7 @@ module.exports = {
 }
 ```
 
-## [Border Width](https://tailwindcss.com/docs/border-width)
+## [Border Width](https://tailwindcss.com/docs/border-width) ⭐️
 
 Utilities for controlling the width of an element's borders.
 
@@ -174,7 +174,7 @@ module.exports = {
 }
 ```
 
-## [Border Color](https://tailwindcss.com/docs/border-color)
+## [Border Color](https://tailwindcss.com/docs/border-color) ⭐️
 
 Utilities for controlling the color of an element's borders.
 
@@ -203,7 +203,7 @@ module.exports = {
 }
 ```
 
-## [Border Opacity](https://tailwindcss.com/docs/border-opacity)
+## [Border Opacity](https://tailwindcss.com/docs/border-opacity) ⭐️
 
 Utilities for controlling the opacity of an element's border color.
 
@@ -236,7 +236,7 @@ Utilities for controlling the style of an element's borders.
 | border-double | border-style: double; |
 | border-none | border-style: none; |
 
-## [Divide Width](https://tailwindcss.com/docs/divide-width)
+## [Divide Width](https://tailwindcss.com/docs/divide-width) ⭐️
 
 Utilities for controlling the border width between elements.
 
@@ -296,7 +296,7 @@ module.exports = {
 }
 ```
 
-## [Divide Color](https://tailwindcss.com/docs/divide-color)
+## [Divide Color](https://tailwindcss.com/docs/divide-color) ⭐️
 
 Utilities for controlling the border color between elements.
 
@@ -322,7 +322,7 @@ module.exports = {
 }
 ```
 
-## [Divide Opacity](https://tailwindcss.com/docs/divide-opacity)
+## [Divide Opacity](https://tailwindcss.com/docs/divide-opacity) ⭐️
 
 Utilities for controlling the opacity borders between elements.
 
@@ -360,7 +360,7 @@ Utilities for controlling the border style between elements.
 | divide-double | border-style: double; |
 | divide-none | border-style: none; |
 
-## [Ring Width](https://tailwindcss.com/docs/ring-width)
+## [Ring Width](https://tailwindcss.com/docs/ring-width) ⭐️
 
 Utilities for creating outline rings with box-shadows.
 
@@ -395,7 +395,7 @@ module.exports = {
 }
 ```
 
-## [Ring Color](https://tailwindcss.com/docs/ring-color)
+## [Ring Color](https://tailwindcss.com/docs/ring-color) ⭐️
 
 Utilities for setting the color of outline rings.
 
@@ -421,7 +421,7 @@ module.exports = {
 }
 ```
 
-## [Ring Opacity](https://tailwindcss.com/docs/ring-opacity)
+## [Ring Opacity](https://tailwindcss.com/docs/ring-opacity) ⭐️
 
 Utilities for setting the opacity of outline rings.
 
@@ -446,7 +446,7 @@ module.exports = {
 }
 ```
 
-## [Ring Offset Width](https://tailwindcss.com/docs/ring-offset-width)
+## [Ring Offset Width](https://tailwindcss.com/docs/ring-offset-width) ⭐️
 
 Utilities for simulating an offset when adding outline rings.
 
@@ -471,7 +471,7 @@ module.exports = {
 }
 ```
 
-## [Ring Offset Color](https://tailwindcss.com/docs/ring-offset-color)
+## [Ring Offset Color](https://tailwindcss.com/docs/ring-offset-color) ⭐️
 
 Utilities for setting the color of outline ring offsets.
 

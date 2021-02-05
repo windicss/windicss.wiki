@@ -35,7 +35,7 @@ module.exports = {
 }
 ```
 
-## [Opacity](https://tailwindcss.com/docs/opacity)
+## [Opacity](https://tailwindcss.com/docs/opacity) ⭐️
 
 Utilities for controlling the opacity of an element.
 
