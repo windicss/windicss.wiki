@@ -1,5 +1,3 @@
-# Official Plugins
-
 windicss has five built-in official plugins, you can add them in the configuration file, they are all from tailwindcss, only made small changes to adapt to the interface of windicss, and added a little unrestricted build feature and purge improvements.
 
 ## [Typography](https://github.com/tailwindlabs/tailwindcss-typography)
