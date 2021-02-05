@@ -125,14 +125,14 @@ motion-reduce | `@media (prefers-reduced-motion: reduce) { ... }` | Targets the 
 | dark | `@media (prefers-color-scheme: dark) { ... }` or `.dark .{utility} { ... }` | Enable utility base on user configuration |
 | light | `@media (prefers-color-scheme: light) { ... }` or `.light .{utility} { ... }` | Enable utility base on user configuration |
 
-## Follow System
+## Following System
 
 | Variant | Rule | Description |
 | :------ | :--- | :---------- |
 | @dark | `@media (prefers-color-scheme: dark) { ... }` | Enable utility when the system turns on dark mode |
 | @light | `@media (prefers-color-scheme: light) { ... }` | Enable utility when the system turns on light mode |
 
-## Follow Application
+## Following Application
 
 | Variant | Rule | Description |
 | :------ | :--- | :---------- |
