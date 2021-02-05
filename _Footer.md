@@ -1,8 +1,12 @@
 [Home](Home) |
 [Introduction](Introduction) |
 [Getting Started](Getting-started) |
-[Customization](Customization) |
-[Base Styles](Base-Styles) |
-[Variants](Variants) |
+[Configuration](Configuration) |
 [Utilities](Utilities) |
-[Interfaces](Interfaces)
+[Preflight](Preflight) |
+[Variants](Variants) |
+[Colors](Colors) |
+[Directives](Directives) |
+[Plugins](Plugins) |
+[Interfaces](Add-plugin) |
+[Contributing](https://github.com/voorjaar/windicss/blob/main/CONTRIBUTING.md)
