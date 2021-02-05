@@ -112,8 +112,8 @@ Utilities for controlling the order of flex and grid items.
 
 | Class | Properties |
 | :---- | :--------- |
-| `order-${int}` | `order: ${int};` |
-| `-order-${int}` | `order: -${int};` |
+| `order-${int}` | order: `${int};` |
+| `-order-${int}` | order: `-${int};` |
 
 ### Customizing
 
