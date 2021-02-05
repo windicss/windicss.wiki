@@ -343,22 +343,22 @@ Utilities for controlling the placement of positioned elements.
 
 | Class | Properties |
 | :---- | :--------- |
-| top-0 | top: 0px; |
-| top-auto | top: auto; |
-| top-px | top: 1px; |
-| top-full | top: 100%; |
-| -top-0 | top: 0px; |
-| -top-px | top: -1px; |
-| -top-full | top: -100%; |
+| right-0 | right: 0px; |
+| right-auto | right: auto; |
+| right-px | right: 1px; |
+| right-full | right: 100%; |
+| -right-0 | right: 0px; |
+| -right-px | right: -1px; |
+| -right-full | right: -100%; |
 
 #### Dynamic Utilities
 
 | Class | Properties |
 | :---- | :--------- |
-| `top-${float}` | top: `${float/4}rem;` |
-| `top-${fraction}` | top: `${percent};` |
-| `-top-${float}` | top: `-${float/4}rem;` |
-| `-top-${fraction}` | top: `${percent};` |
+| `right-${float}` | right: `${float/4}rem;` |
+| `right-${fraction}` | right: `${percent};` |
+| `-right-${float}` | right: `-${float/4}rem;` |
+| `-right-${fraction}` | right: `${percent};` |
 
 ### Bottom
 
@@ -366,22 +366,22 @@ Utilities for controlling the placement of positioned elements.
 
 | Class | Properties |
 | :---- | :--------- |
-| top-0 | top: 0px; |
-| top-auto | top: auto; |
-| top-px | top: 1px; |
-| top-full | top: 100%; |
-| -top-0 | top: 0px; |
-| -top-px | top: -1px; |
-| -top-full | top: -100%; |
+| bottom-0 | bottom: 0px; |
+| bottom-auto | bottom: auto; |
+| bottom-px | bottom: 1px; |
+| bottom-full | bottom: 100%; |
+| -bottom-0 | bottom: 0px; |
+| -bottom-px | bottom: -1px; |
+| -bottom-full | bottom: -100%; |
 
 #### Dynamic Utilities
 
 | Class | Properties |
 | :---- | :--------- |
-| `top-${float}` | top: `${float/4}rem;` |
-| `top-${fraction}` | top: `${percent};` |
-| `-top-${float}` | top: `-${float/4}rem;` |
-| `-top-${fraction}` | top: `${percent};` |
+| `bottom-${float}` | bottom: `${float/4}rem;` |
+| `bottom-${fraction}` | bottom: `${percent};` |
+| `-bottom-${float}` | bottom: `-${float/4}rem;` |
+| `-bottom-${fraction}` | bottom: `${percent};` |
 
 ### Left
 
@@ -389,19 +389,19 @@ Utilities for controlling the placement of positioned elements.
 
 | Class | Properties |
 | :---- | :--------- |
-| top-0 | top: 0px; |
-| top-auto | top: auto; |
-| top-px | top: 1px; |
-| top-full | top: 100%; |
-| -top-0 | top: 0px; |
-| -top-px | top: -1px; |
-| -top-full | top: -100%; |
+| left-0 | left: 0px; |
+| left-auto | left: auto; |
+| left-px | left: 1px; |
+| left-full | left: 100%; |
+| -left-0 | left: 0px; |
+| -left-px | left: -1px; |
+| -left-full | left: -100%; |
 
 #### Dynamic Utilities
 
 | Class | Properties |
 | :---- | :--------- |
-| `top-${float}` | top: `${float/4}rem;` |
-| `top-${fraction}` | top: `${percent};` |
-| `-top-${float}` | top: `-${float/4}rem;` |
-| `-top-${fraction}` | top: `${percent};` |
+| `left-${float}` | left: `${float/4}rem;` |
+| `left-${fraction}` | left: `${percent};` |
+| `-left-${float}` | left: `-${float/4}rem;` |
+| `-left-${fraction}` | left: `${percent};` |
