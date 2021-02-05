@@ -17,7 +17,7 @@
 [Preflight](Preflight)<br>
 [Variants](Variants)<br>
 [Colors](Colors)<br>
-[Directives](Getting-started#installation)<br>
+[Directives](Directives)<br>
 
 **Utilities**<br>
 [Layout](Layout)<br>
