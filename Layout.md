@@ -458,8 +458,8 @@ Utilities for controlling the stack order of an element.
 
 | Class | Properties |
 | :---- | :--------- |
-| `z-${int}` | `z-index: ${int};` |
-| `-z-${int}` | `z-index: -${int};` |
+| `z-${int}` | z-index: `${int};` |
+| `-z-${int}` | z-index: `-${int};` |
 
 ### Customizing
 

@@ -96,7 +96,7 @@ module.exports = {
 }
 ```
 
-## [Order](https://tailwindcss.com/docs/order)
+## [Order](https://tailwindcss.com/docs/order) ⭐️
 
 Utilities for controlling the order of flex and grid items.
 
