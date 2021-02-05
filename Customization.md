@@ -104,12 +104,12 @@ However, there are still two key points that may be inconsistent with the perfor
 
 - [x] presets
 - [x] darkMode
-- [x] theme
-  
-- [x] variantOrder
-- [x] plugins
+- [x] prefix
 - [x] separator
 - [x] important
+- [x] theme
+- [x] variantOrder
+- [x] plugins
 
 > The following configurations can be defined, but they will not be used, and maybe will in the future. I am considering about this.
 
