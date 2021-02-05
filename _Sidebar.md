@@ -30,22 +30,29 @@
 [Theme Variants](Variants#theme-variants)<br>
 
 **Utilities**<br>
-[Layout](Variants)<br>
-[Flexbox](Variants)<br>
-[Grid](Variants)<br>
-[Box Alignment](Variants)<br>
-[Spacing](Variants)<br>
-[Sizing](Variants)<br>
-[Typography](Variants)<br>
-[Backgrounds](Variants)<br>
-[Borders](Variants)<br>
-[Effects](Variants)<br>
-[Tables](Variants)<br>
-[Transitions and Animation](Variants)<br>
-[Transforms](Variants)<br>
-[Interactivity](Variants)<br>
-[SVG](Variants)<br>
-[Accessibility](Variants)<br>
+[Layout](Layout)<br>
+[Flexbox](Flexbox)<br>
+[Grid](Grid)<br>
+[Box Alignment](Box-alignment)<br>
+[Spacing](Spacing)<br>
+[Sizing](Sizing)<br>
+[Typography](Typography)<br>
+[Backgrounds](Backgrounds)<br>
+[Borders](Borders)<br>
+[Effects](Effects)<br>
+[Tables](Tables)<br>
+[Transitions and Animation](Transitions-and-animation)<br>
+[Transforms](Transforms)<br>
+[Interactivity](Interactivity)<br>
+[SVG](SVG)<br>
+[Accessibility](Accessibility)<br>
+
+**Plugins**<br>
+[Typography](Plugins#typography)<br>
+[Forms](Plugins#forms)<br>
+[Aspect Ratio](Plugins#aspect-ratio)<br>
+[Line Clamp](Plugins#line-clamp)<br>
+[Filters](Plugins#filters)<br>
 
 **Interfaces**<br>
 [Processor](Variants)<br>
