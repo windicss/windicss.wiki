@@ -84,55 +84,55 @@ Variants specify under what circumstances your utilities will be activated, it m
 
 | Variant | Rule | Description |
 | :------ | :--- | :---------- |
-| before | `.{utility}::before { ... }` | |
-| after | `.{utility}::after { ... }` | |
-| first-letter | `.{utility}::first-letter { ... }` | |
-| first-line | `.{utility}::first-line { ... }` | |
-| selection | `.{utility}::selection { ... }` | |
+| before | `.{utility}::before { ... }` | Targets the before pseudo-element. |
+| after | `.{utility}::after { ... }` | Targets the after pseudo-element. |
+| first-letter | `.{utility}::first-letter { ... }` | Targets the first-letter pseudo-element. |
+| first-line | `.{utility}::first-line { ... }` | Targets the first-line pseudo-element. |
+| selection | `.{utility}::selection { ... }` | Targets the selection pseudo-element. |
 
 ### Parent Selectors
 
 | Variant | Rule | Description |
 | :------ | :--- | :---------- |
-| group-hover | `.group:hover .${utility} { ... }` | |
-| group-focus | `.group:focus .${utility} { ... }` | |
-| group-active | `.group:active .${utility} { ... }` | |
-| group-visited | `.group:visited .${utility} { ... }` | |
+| group-hover | `.group:hover .${utility} { ... }` | Targets an element when a marked parent matches the hover pseudo-class. |
+| group-focus | `.group:focus .${utility} { ... }` | Targets an element when a marked parent matches the focus pseudo-class. |
+| group-active | `.group:active .${utility} { ... }` | Targets an element when a marked parent matches the active pseudo-class. |
+| group-visited | `.group:visited .${utility} { ... }` | Targets an element when a marked parent matches the visited pseudo-class. |
 
 
 ### Child Selectors
 
 | Variant | Rule | Description |
 | :------ | :--- | :---------- |
-| svg | `.${utility} svg { ... }` | |
-| all | `.${utility} * { ... }` | |
-| all-child | `.${utility} > * { ... }` | |
-| sibling | `.${utility} ~ * { ... }` | |
+| svg | `.${utility} svg { ... }` | Targets svg nodes. |
+| all | `.${utility} * { ... }` | Targets all nodes. |
+| all-child | `.${utility} > * { ... }` | Targets all child nodes. |
+| sibling | `.${utility} ~ * { ... }` | Targets sibling nodes . |
 
 ### Media Query
 
 | Variant | Rule | Description |
 | :------ | :--- | :---------- |
 | motion-safe | `@media (prefers-reduced-motion: no-preference) { ... }` | Targets the prefers-reduced-motion: no-preference media query.
-motion-reduce | `@media (prefers-reduced-motion: reduce) { ... }` | Targets the prefers-reduced-motion: reduce media query.
+| motion-reduce | `@media (prefers-reduced-motion: reduce) { ... }` | Targets the prefers-reduced-motion: reduce media query.
 
 ## Theme Variants
 
-## Default
+### Default
 
 | Variant | Rule | Description |
 | :------ | :--- | :---------- |
 | dark | `@media (prefers-color-scheme: dark) { ... }` or `.dark .{utility} { ... }` | Enable utility base on user configuration |
 | light | `@media (prefers-color-scheme: light) { ... }` or `.light .{utility} { ... }` | Enable utility base on user configuration |
 
-## Following System
+### Following System
 
 | Variant | Rule | Description |
 | :------ | :--- | :---------- |
 | @dark | `@media (prefers-color-scheme: dark) { ... }` | Enable utility when the system turns on dark mode |
 | @light | `@media (prefers-color-scheme: light) { ... }` | Enable utility when the system turns on light mode |
 
-## Following Application
+### Following Application
 
 | Variant | Rule | Description |
 | :------ | :--- | :---------- |
