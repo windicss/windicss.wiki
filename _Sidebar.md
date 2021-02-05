@@ -45,5 +45,5 @@
 [Filters](Plugins#filters)<br>
 
 **Interfaces**<br>
-[Processor](Processor)<br>
-[Plugin](Add-plugin)<br>
+[Processor](Processor-Interfaces)<br>
+[Plugin](Plugin-Interfaces)<br>
