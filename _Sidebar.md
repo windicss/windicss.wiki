@@ -7,27 +7,17 @@
 
 **Getting Started**<br>
 [Installation](Getting-started#installation)<br>
+[Configuration](Configuration)<br>
 [Release Notes](https://github.com/voorjaar/windicss/releases)<br>
 [Using with Preprocessors](Getting-started#using-with-preprocessors)<br>
 [Contributing Instructions](https://github.com/voorjaar/windicss/blob/main/CONTRIBUTING.md)<br>
 
-**Customization**<br>
-[Configuration](Getting-started#installation)<br>
-[Theme](Getting-started#installation)<br>
-[Breakpoints](Getting-started#installation)<br>
-[Colors](Getting-started#installation)<br>
-[Spacing](Getting-started#installation)<br>
-[Variants](Getting-started#installation)<br>
-[Plugins](Getting-started#installation)<br>
-[Presets](Getting-started#installation)<br>
-
-**Base Styles**<br>
+**Core Concepts**<br>
+[Utilities](Utilities)<br>
 [Preflight](Preflight)<br>
-
-**Variants**<br>
-[Screen Variants](Variants#screen-variants)<br>
-[State Variants](Variants#state-variants)<br>
-[Theme Variants](Variants#theme-variants)<br>
+[Variants](Variants)<br>
+[Colors](Colors)<br>
+[Directives](Getting-started#installation)<br>
 
 **Utilities**<br>
 [Layout](Layout)<br>
@@ -55,7 +45,5 @@
 [Filters](Plugins#filters)<br>
 
 **Interfaces**<br>
-[Processor](Variants)<br>
-[Plugin](Variants)<br>
-[Directive](Variants)<br>
-[Example](Examples)<br>
+[Processor](Processor)<br>
+[Plugin](Add-plugin)<br>
