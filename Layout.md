@@ -147,10 +147,261 @@ Utilities for controlling the wrapping of content around an element.
 
 Utilities for controlling how a replaced element's content should be resized.
 
-| Class  | Properties |
-| :----- | :--------- |
+| Class | Properties |
+| :---- | :--------- |
 | object-contain | object-fit: contain; |
 | object-cover | object-fit: cover; |
 | object-fill | object-fit: fill; |
 | object-none | object-fit: none; |
 | object-scale-down | object-fit: scale-down; |
+
+## [Object Position](https://tailwindcss.com/docs/object-position)
+
+Utilities for controlling how a replaced element's content should be positioned within its container.
+
+| Class | Properties |
+| :---- | :--------- |
+| object-bottom | object-position: bottom; |
+| object-center | object-position: center; |
+| object-left | object-position: left; |
+| object-left-bottom | object-position: left bottom; |
+| object-left-top | object-position: left top; |
+| object-right | object-position: right; |
+| object-right-bottom | object-position: right bottom; |
+| object-right-top | object-position: right top; |
+| object-top | object-position: top; |
+
+### Customizing
+
+```js
+// tailwind.config.js
+module.exports = {
+  theme: {
+    objectPosition: {
+      bottom: 'bottom',
+      center: 'center',
+      left: 'left',
+      'left-bottom': 'left bottom',
+      'left-top': 'left top',
+      right: 'right',
+      'right-bottom': 'right bottom',
+      'right-top': 'right top',
+      top: 'top',
+      'center-bottom': 'center bottom'
+      'center-top': 'center top',
+    }
+  }
+}
+```
+
+## [Overflow](https://tailwindcss.com/docs/overflow)
+
+Utilities for controlling how an element handles content that is too large for the container.
+
+| Class | Properties |
+| :---- | :--------- |
+| overflow-auto | overflow: auto; |
+| overflow-hidden | overflow: hidden; |
+| overflow-visible | overflow: visible; |
+| overflow-scroll | overflow: scroll; |
+| overflow-x-auto | overflow-x: auto; |
+| overflow-y-auto | overflow-y: auto; |
+| overflow-x-hidden | overflow-x: hidden; |
+| overflow-y-hidden | overflow-y: hidden; |
+| overflow-x-visible | overflow-x: visible; |
+| overflow-y-visible | overflow-y: visible; |
+| overflow-x-scroll | overflow-x: scroll; |
+| overflow-y-scroll | overflow-y: scroll; |
+
+## [Overscroll Behavior](https://tailwindcss.com/docs/overscroll-behavior)}
+
+Utilities for controlling how the browser behaves when reaching the boundary of a scrolling area.
+
+| Class | Properties |
+| :---- | :--------- |
+| overscroll-auto | overscroll-behavior: auto; |
+| overscroll-contain | overscroll-behavior: contain; |
+| overscroll-none | overscroll-behavior: none; |
+| overscroll-y-auto | overscroll-behavior-y: auto; |
+| overscroll-y-contain | overscroll-behavior-y: contain; |
+| overscroll-y-none | overscroll-behavior-y: none; |
+| overscroll-x-auto | overscroll-behavior-x: auto; |
+| overscroll-x-contain | overscroll-behavior-x: contain; |
+| overscroll-x-none | overscroll-behavior-x: none; |
+
+## [Position](https://tailwindcss.com/docs/position)
+
+Utilities for controlling how an element is positioned in the DOM.
+
+| Class | Properties |
+| :---- | :--------- |
+| static | position: static; |
+| fixed | position: fixed; |
+| absolute | position: absolute; |
+| relative | position: relative; |
+| sticky | position: sticky; |
+
+## [Top / Right / Bottom / Left](https://tailwindcss.com/docs/top-right-bottom-left) ⭐️
+
+Utilities for controlling the placement of positioned elements.
+
+### Inset
+
+#### Static Utilities
+
+| Class | Properties |
+| :---- | :--------- |
+| inset-0 | top: 0px;<br>right: 0px;<br>bottom: 0px;<br>left: 0px; |
+| inset-auto | top: auto;<br>right: auto;<br>bottom: auto;<br>left: auto; |
+| inset-px | top: 1px;<br>right: 1px;<br>bottom: 1px;<br>left: 1px; |
+| inset-full | top: 100%;<br>right: 100%;<br>bottom: 100%;<br>left: 100%; |
+| -inset-0 | top: 0px;<br>right: 0px;<br>bottom: 0px;<br>left: 0px; |
+| -inset-px | top: -1px;<br>right: -1px;<br>bottom: -1px;<br>left: -1px; |
+| -inset-full | top: -100%;<br>right: -100%;<br>bottom: -100%;<br>left: -100%; |
+
+#### Dynamic Utilities
+
+| Class | Properties |
+| :---- | :--------- |
+| `inset-${float}` | top: `${float/4}rem;`<br>right: `${float/4}rem;`<br>bottom: `${float/4}rem;`<br>left: `${float/4}rem;` |
+| `inset-${fraction}` | top: `${percent};`<br>right: `${percent};`<br>bottom: `${percent};`<br>left: `${percent};` |
+| `-inset-${float}` | top: `-${float/4}rem;`<br>right: `-${float/4}rem;`<br>bottom: `-${float/4}rem;`<br>left: `-${float/4}rem;` |
+| `-inset-${fraction}` | top: `-${percent};`<br>right: `-${percent};`<br>bottom: `-${percent};`<br>left: `-${percent};` |
+
+### Inset Y
+
+#### Static Utilities
+
+| Class | Properties |
+| :---- | :--------- |
+| inset-y-0 | top: 0px;<br>bottom: 0px; |
+| inset-y-auto | top: auto;<br>bottom: auto; |
+| inset-y-px | top: 1px;<br>bottom: 1px; |
+| inset-y-full | top: 100%;<br>bottom: 100%; |
+| -inset-y-0 | top: 0px;<br>bottom: 0px; |
+| -inset-y-px | top: -1px;<br>bottom: -1px; |
+| -inset-y-full | top: -100%;<br>bottom: -100%; |
+
+#### Dynamic Utilities
+
+| Class | Properties |
+| :---- | :--------- |
+| `inset-y-${float}` | top: `${float/4}rem;`<br>bottom: `${float/4}rem;` |
+| `inset-y-${fraction}` | top: `${percent};`<br>bottom: `${percent};` |
+| `-inset-y-${float}` | top: `-${float/4}rem;`<br>bottom: `-${float/4}rem;` |
+| `-inset-y-${fraction}` | top: `${percent};`<br>bottom: `${percent};` |
+
+### Inset X
+
+#### Static Utilities
+
+| Class | Properties |
+| :---- | :--------- |
+| inset-x-0 | right: 0px;<br>left: 0px; |
+| inset-x-auto | right: auto;<br>left: auto; |
+| inset-x-px | right: 1px;<br>left: 1px; |
+| inset-x-full | right: 100%;<br>left: 100%; |
+| -inset-x-0 | right: 0px;<br>left: 0px; |
+| -inset-x-px | right: -1px;<br>left: -1px; |
+| -inset-x-full | right: -100%;<br>left: -100%; |
+
+#### Dynamic Utilities
+
+| Class | Properties |
+| :---- | :--------- |
+| `inset-x-${float}` | right: `${float/4}rem;`<br>left: `${float/4}rem;` |
+| `inset-x-${fraction}` | right: `${percent};`<br>left: `${percent};` |
+| `-inset-x-${float}` | right: `-${float/4}rem;`<br>left: `-${float/4}rem;` |
+| `-inset-x-${fraction}` | right: `${percent};`<br>left: `${percent};` |
+
+### Top
+
+#### Static Utilities
+
+| Class | Properties |
+| :---- | :--------- |
+| top-0 | top: 0px; |
+| top-auto | top: auto; |
+| top-px | top: 1px; |
+| top-full | top: 100%; |
+| -top-0 | top: 0px; |
+| -top-px | top: -1px; |
+| -top-full | top: -100%; |
+
+#### Dynamic Utilities
+
+| Class | Properties |
+| :---- | :--------- |
+| `top-${float}` | top: `${float/4}rem;` |
+| `top-${fraction}` | top: `${percent};` |
+| `-top-${float}` | top: `-${float/4}rem;` |
+| `-top-${fraction}` | top: `${percent};` |
+
+### Right
+
+#### Static Utilities
+
+| Class | Properties |
+| :---- | :--------- |
+| top-0 | top: 0px; |
+| top-auto | top: auto; |
+| top-px | top: 1px; |
+| top-full | top: 100%; |
+| -top-0 | top: 0px; |
+| -top-px | top: -1px; |
+| -top-full | top: -100%; |
+
+#### Dynamic Utilities
+
+| Class | Properties |
+| :---- | :--------- |
+| `top-${float}` | top: `${float/4}rem;` |
+| `top-${fraction}` | top: `${percent};` |
+| `-top-${float}` | top: `-${float/4}rem;` |
+| `-top-${fraction}` | top: `${percent};` |
+
+### Bottom
+
+#### Static Utilities
+
+| Class | Properties |
+| :---- | :--------- |
+| top-0 | top: 0px; |
+| top-auto | top: auto; |
+| top-px | top: 1px; |
+| top-full | top: 100%; |
+| -top-0 | top: 0px; |
+| -top-px | top: -1px; |
+| -top-full | top: -100%; |
+
+#### Dynamic Utilities
+
+| Class | Properties |
+| :---- | :--------- |
+| `top-${float}` | top: `${float/4}rem;` |
+| `top-${fraction}` | top: `${percent};` |
+| `-top-${float}` | top: `-${float/4}rem;` |
+| `-top-${fraction}` | top: `${percent};` |
+
+### Left
+
+#### Static Utilities
+
+| Class | Properties |
+| :---- | :--------- |
+| top-0 | top: 0px; |
+| top-auto | top: auto; |
+| top-px | top: 1px; |
+| top-full | top: 100%; |
+| -top-0 | top: 0px; |
+| -top-px | top: -1px; |
+| -top-full | top: -100%; |
+
+#### Dynamic Utilities
+
+| Class | Properties |
+| :---- | :--------- |
+| `top-${float}` | top: `${float/4}rem;` |
+| `top-${fraction}` | top: `${percent};` |
+| `-top-${float}` | top: `-${float/4}rem;` |
+| `-top-${fraction}` | top: `${percent};` |
