@@ -1,5 +1,3 @@
-# Variants
-
 Variants specify under what circumstances your utilities will be activated, it may be screen size or system theme or dom element status. By default, you will specify it by `:` separator, and you can combine them arbitrarily. Such as, "`sm:bg-red-500 sm:hover:bg-green-300 dark:bg-white`".
 
 ## Screen Variants
