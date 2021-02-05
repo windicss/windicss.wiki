@@ -1,5 +1,3 @@
-# [Colors](https://tailwindcss.com/docs/customizing-colors)
-
 ## Default Configuration
 
 ```js
