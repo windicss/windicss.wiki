@@ -8,5 +8,5 @@
 [Colors](Colors) |
 [Directives](Directives) |
 [Plugins](Plugins) |
-[Interfaces](Add-plugin) |
+[Interfaces](Plugin-Interfaces) |
 [Contributing](https://github.com/voorjaar/windicss/blob/main/CONTRIBUTING.md)
