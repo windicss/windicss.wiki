@@ -213,7 +213,7 @@ Utilities for controlling how an element handles content that is too large for t
 | overflow-x-scroll | overflow-x: scroll; |
 | overflow-y-scroll | overflow-y: scroll; |
 
-## [Overscroll Behavior](https://tailwindcss.com/docs/overscroll-behavior)}
+## [Overscroll Behavior](https://tailwindcss.com/docs/overscroll-behavior)
 
 Utilities for controlling how the browser behaves when reaching the boundary of a scrolling area.
 
