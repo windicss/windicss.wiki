@@ -368,15 +368,15 @@ Utilities for creating outline rings with box-shadows.
 
 | Class | Properties |
 | :---- | :--------- |
-| * | box-shadow: 0 0 #0000; |
-| ring | box-shadow: var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color); |
+| * | --tw-ring-inset: var(--tw-empty,/*!*/ /*!*/);<br>--tw-ring-offset-width: theme('ringOffsetWidth.DEFAULT', '0px');<br>--tw-ring-offset-color: theme('ringOffsetColor.DEFAULT', '#fff');<br>--tw-ring-color: `rgba(${hex2RGB(theme('ringColor.DEFAULT', '#93C5FD'))?.join(', ')}, ${theme('ringOpacity.DEFAULT', '0.5'))`;<br>--tw-ring-offset-shadow': '0 0 #0000';<br>--tw-ring-shadow: 0 0 #0000; |
+| ring | --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);<br>--tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);<br>box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000); |
 | ring-inset | --tw-ring-inset: inset; |
 
 ### Dynamic Utilities
 
 | Class | Properties |
 | :---- | :--------- |
-| `ring-${int}` | box-shadow: `var(--tw-ring-inset) 0 0 0 calc(${int}px + var(--tw-ring-offset-width)) var(--tw-ring-color);` |
+| `ring-${int}` | --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);<br>--tw-ring-shadow: `var(--tw-ring-inset) 0 0 0 calc(${int}+ var(--tw-ring-offset-width)) var(--tw-ring-color);`<br>box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000); |
 
 ### Customizing
 
@@ -452,7 +452,7 @@ Utilities for simulating an offset when adding outline rings.
 
 | Class | Properties |
 | :---- | :--------- |
-| `ring-offset-${int}` | --tw-ring-offset-width: `${int}px;`<br>box-shadow: 0 0 0 var(--ring-offset-width) var(--ring-offset-color), var(--ring-shadow); |
+| `ring-offset-${int}` | --tw-ring-offset-width: `${int}px;` |
 
 ### Customizing
 
@@ -477,9 +477,9 @@ Utilities for setting the color of outline ring offsets.
 
 | Class | Properties |
 | :---- | :--------- |
-| ring-offset-transparent | --tw-ring-offset-color: transparent;<br>box-shadow: 0 0 0 var(--ring-offset-width) var(--ring-offset-color), var(--ring-shadow); |
-| ring-offset-current | --tw-ring-offset-color: currentColor;<br>box-shadow: 0 0 0 var(--ring-offset-width) var(--ring-offset-color), var(--ring-shadow); |
-| `ring-offset-${color}` | --tw-ring-offset-color: `${hex};`<br>box-shadow: 0 0 0 var(--ring-offset-width) var(--ring-offset-color), var(--ring-shadow); |
+| ring-offset-transparent | --tw-ring-offset-color: transparent; |
+| ring-offset-current | --tw-ring-offset-color: currentColor; |
+| `ring-offset-${color}` | --tw-ring-offset-color: `${hex};` |
 
 ### Customizing
 
