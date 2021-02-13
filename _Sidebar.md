@@ -4,6 +4,7 @@
 [What is windicss](Introduction#what-is-windicss)<br>
 [Why using it](Introduction#why-using-it)<br>
 [How it works](Introduction#how-it-works)
+[The Story](Story)
 
 **Getting Started**<br>
 [Installation](Getting-started#installation)<br>
