@@ -1,5 +1,3 @@
-# The story of windicss
-
 > After two months of development, I am very happy to tell you that windicss has now entered the stable version stage. From now on, there will be no destructive improvements added, please rest assured to use.
 
 So far, we have implemented the following features:
@@ -19,7 +17,7 @@ So, now I think I should talk about why I am doing this project.
 
 It is always a pleasant experience to use tailwind to develop the front-end. I tried other front-end frameworks, but when I met tailwind, I never changed it. Componentization is the most attractive part for me. You know, you can easily implement an html component and share it with others.
 
-But when I used sapper and tailwind together, the problem appeared, first of all, the problem of speed. When my project became larger and there were about dozens of components, the initial compilation speed reached 3s, and the hot update speed was more than 1s. It was a very unpleasant experience. When you make a change and realize the delay , I believe you will become crazy just like me.
+But when I used sapper and tailwind together, the problem appeared, first of all, the problem of speed. When my project became larger and there were about dozens of components, the initial compilation speed reached 3s, and the hot update speed was more than 1s. It was a very unpleasant experience. When you make a change and realize the delay, I believe you will become crazy just like me.
 
 After that, I created a post on reddit and found that someone was interested in the same thing, so the project started. As it happens, I just learned TypeScript that night, so I decided to adopt it. Now that even I think about it, it still feels incredible. This is the first TypeScript project I have done. It's really amazing.
 
