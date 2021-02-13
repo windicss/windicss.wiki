@@ -34,4 +34,6 @@ vue: [vue-windicss-preprocess](https://github.com/voorjaar/vue-windicss-preproce
 
 svelte: [svelte-windicss-preprocess](https://github.com/voorjaar/svelte-windicss-preprocess)
 
+vite: [vite-plugin-windicss](https://github.com/antfu/vite-plugin-windicss)
+
 react and angular: coming soon...
