@@ -8,11 +8,11 @@ Just in case you have never touched tailwindcss, you can think of it as an inlin
 
 ### Speed
 
-When windicss was originally developed, the idea was to adapt to the modern JavaScript frameworks, so every time it was built, it was built according to the called utilities, instead of simply generating all the utilities like tailwindcss. This makes windicss build very fast and no need to purge.
+When windicss was originally developed, the idea was to adapt to the modern JavaScript frameworks, so **every time it was built, it was built according to the called utilities, instead of simply generating all the utilities like tailwindcss.** This makes windicss build very fast and no need to purge.
 
 Of course you might say that tailwindcss only needs to be built once, and then there is no need to build it again, but is this really correct? Every time you modify the configuration file, it will result in 2-3s or even longer build time, which may make people crazy in practice. Even if you don't modify the configuration file, when you modify the tailwind directives in each module, the build speed is not satisfactory, because tailwind is based on postcss and does not have its own css builder. It is difficult to bring satisfactory speed when using postcss, because it has too many tasks to deal with, such as variables, syntax analysis, syntax debugging and correction, etc., which seriously slows down his compilation speed.
 
-We can imagine that SFC frameworks like vuejs and sveltejs have built-in CSS syntax analysis and error correction, and when we use tailwind, do we really need nested syntax supported by sass or postcss? The answer is obviously no. So windicss comes with a simple CSS parser. Its only job is to transform CSS and process tailwind directives, which makes the compilation speed of tailwind directives significantly improved.
+We can imagine that SFC frameworks like vuejs and sveltejs have built-in CSS syntax analysis and error correction, and when we use tailwind, do we really need nested syntax supported by sass or postcss? The answer is obviously no. So windicss comes with a **simple CSS parser**. Its only job is to transform CSS and process tailwind directives, which makes the compilation speed of tailwind directives significantly improved.
 
 ### Unrestricted build
 
