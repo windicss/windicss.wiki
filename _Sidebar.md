@@ -3,8 +3,8 @@
 **Introduction**<br>
 [What is windicss](Introduction#what-is-windicss)<br>
 [Why using it](Introduction#why-using-it)<br>
-[How it works](Introduction#how-it-works)
-[The Story](Story)
+[How it works](Introduction#how-it-works)<br>
+[The Story of windicss](The-story-of-windicss)<br>
 
 **Getting Started**<br>
 [Installation](Getting-started#installation)<br>
