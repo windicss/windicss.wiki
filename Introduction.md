@@ -86,11 +86,7 @@ You can use all variants as html attributes to group your utilities. But you sho
 <div class="bg-white font-light sm:hover:(bg-gray-100 font-medium)"/>
 ```
 
-#### 3. cross browser support
-
-Windicss has native cross-browser support, which is meant to replace autoprefixer. The implementation method is simply to add cross-browser properties. We believe that if each of your utilities implements cross-browser support, then the entire css will implement cross-browser support. In this way, we transfer the work of autoprefixer to the utility developers, which may be better.
-
-#### 4. new screens
+#### 3. new screens
 
 ```css
 sm: @media (min-width:640px);
@@ -99,7 +95,7 @@ sm: @media (min-width:640px);
 ...
 ```
 
-#### 5. new themes
+#### 4. new themes
 
 ```js
 dark: .dark // base on your configuration 
@@ -108,11 +104,11 @@ light: .light
 @light: @media (prefers-color-scheme:light);
 ```
 
-#### 6. new states
+#### 5. new states
 
 Support all css [pseudo elements and pseudo classes](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes).
 
-#### 7. postcss build support
+#### 6. postcss build support
 
 Since windicss will not pollute your runtime, it will still generate simple css files, so you can still use postcss plugins in the final build if you want other features.
 
