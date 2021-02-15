@@ -2,6 +2,8 @@
 
 Next-generation Tailwind CSS compiler.
 
+## Plugins
+
 | | |
 | --- | --- |
 | Vue | [vue-windicss-preprocess](https://github.com/voorjaar/vue-windicss-preprocess) |
