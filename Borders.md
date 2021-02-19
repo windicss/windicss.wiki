@@ -328,7 +328,7 @@ Utilities for controlling the opacity borders between elements.
 
 | Class | Properties |
 | :---- | :--------- |
-| `border-opacity-${int<=100}` | --tw-border-opacity: `${int/100};` |
+| `divide-opacity-${int<=100}` | --tw-border-opacity: `${int/100};` |
 
 
 ### Customizing
